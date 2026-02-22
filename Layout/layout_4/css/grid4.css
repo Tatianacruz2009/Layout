@@ -1,0 +1,59 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body{
+    width: 100vh;
+    height: 100vh;
+    font-family: Arial,sans-serif;
+}
+
+.container {
+    display: grid;
+    margin: 50px auto;
+    grid-template-columns: 120px 1fr 120px;
+    grid-template-rows: 60px 120px 120px 60px;
+    grid-template-areas: 
+       "header header header"
+       "b11 b2 b3"
+       "b12 b2 b3"
+       "footer footer footer "
+       ;
+    gap: 5px;
+    height: 100vh;
+    width: 100vh;
+}
+
+.item {
+    background-color: gray;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    grid-area: header;
+
+}
+
+.b11 {
+    grid-area: b11;
+}
+
+.b12 {
+    grid-area: b12;
+}
+
+.b2 {
+    grid-area: b2;
+}
+
+.b3 {
+    grid-area: b3;
+}
+
+.footer {
+    grid-area: footer;
+}
